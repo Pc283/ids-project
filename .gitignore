@@ -5,3 +5,4 @@ __pycache__/
 *.parquet
 *.pyc
 .DS_Store
+!sample_flows.csv
